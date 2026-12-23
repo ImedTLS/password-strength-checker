@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vérificateur de mot de passe</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="panel">
+    <p class="eyebrow">OUTIL PÉDAGOGIQUE • SÉCURITÉ</p>
+    <h1>Vérificateur de mot de passe</h1>
+    <p class="sub">Évaluez quelques critères de robustesse directement dans votre navigateur.</p>
+    <label for="password">Votre mot de passe de test</label>
+    <div class="field"><input id="password" type="password" autocomplete="off" placeholder="Saisissez un mot de passe"><button id="toggle" type="button">Afficher</button></div>
+    <div class="meter"><div id="bar"></div></div>
+    <p id="score" aria-live="polite">En attente d'une saisie</p>
+    <ul id="checks">
+      <li data-check="length">Au moins 12 caractères</li><li data-check="lower">Une minuscule</li>
+      <li data-check="upper">Une majuscule</li><li data-check="number">Un chiffre</li>
+      <li data-check="symbol">Un caractère spécial</li>
+    </ul>
+    <p class="notice">Confidentialité : le texte saisi reste dans cette page et n'est transmis à aucun serveur. N'utilisez pas votre vrai mot de passe.</p>
+  </main>
+  <script src="script.js"></script>
+</body></html>
